@@ -1,0 +1,46 @@
+{
+  "Senior Data Scientist": {
+    "required_skills": {
+      "Python": 5,
+      "SQL": 4,
+      "Statistics": 5,
+      "Machine Learning": 4,
+      "Cloud Computing": 3
+    },
+    "importance": {
+      "Python": 1.0,
+      "SQL": 0.8,
+      "Statistics": 0.9,
+      "Machine Learning": 1.0,
+      "Cloud Computing": 0.7
+    }
+  },
+  "Machine Learning Engineer": {
+    "required_skills": {
+      "Python": 5,
+      "Machine Learning": 5,
+      "Deep Learning": 4,
+      "MLOps": 3
+    },
+    "importance": {
+      "Python": 1.0,
+      "Machine Learning": 1.0,
+      "Deep Learning": 0.9,
+      "MLOps": 0.8
+    }
+  },
+  "Cloud Architect": {
+    "required_skills": {
+      "Cloud Computing": 5,
+      "Docker": 4,
+      "Kubernetes": 4,
+      "Security": 4
+    },
+    "importance": {
+      "Cloud Computing": 1.0,
+      "Docker": 0.9,
+      "Kubernetes": 0.9,
+      "Security": 0.8
+    }
+  }
+}

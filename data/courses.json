@@ -1,0 +1,50 @@
+[
+  {
+    "id": "CRS001",
+    "title": "Advanced Machine Learning with Python",
+    "provider": "Coursera",
+    "skills_covered": ["Machine Learning", "Python"],
+    "level": "Intermediate",
+    "relevance": 0.9
+  },
+  {
+    "id": "CRS002",
+    "title": "Deep Learning Specialization",
+    "provider": "DeepLearning.AI",
+    "skills_covered": ["Deep Learning", "Machine Learning"],
+    "level": "Advanced",
+    "relevance": 0.95
+  },
+  {
+    "id": "CRS003",
+    "title": "AWS Certified Solutions Architect",
+    "provider": "Amazon Web Services",
+    "skills_covered": ["Cloud Computing"],
+    "level": "Intermediate",
+    "relevance": 1.0
+  },
+  {
+    "id": "CRS004",
+    "title": "Kubernetes in Practice",
+    "provider": "Udemy",
+    "skills_covered": ["Kubernetes", "Docker"],
+    "level": "Intermediate",
+    "relevance": 0.85
+  },
+  {
+    "id": "CRS005",
+    "title": "MLOps with SageMaker",
+    "provider": "ACloudGuru",
+    "skills_covered": ["MLOps", "Cloud Computing"],
+    "level": "Intermediate",
+    "relevance": 0.9
+  },
+  {
+    "id": "CRS006",
+    "title": "Statistics for Data Science",
+    "provider": "edX",
+    "skills_covered": ["Statistics"],
+    "level": "Beginner",
+    "relevance": 0.8
+  }
+]

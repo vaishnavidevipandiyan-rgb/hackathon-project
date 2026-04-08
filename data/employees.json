@@ -1,0 +1,32 @@
+[
+  {
+    "employee_id": "EMP001",
+    "name": "Alice Johnson",
+    "current_role": "Junior Data Scientist",
+    "skills": {
+      "Python": 4,
+      "SQL": 3,
+      "Statistics": 3,
+      "Machine Learning": 2
+    },
+    "performance_rating": 4.5,
+    "experience_years": 2,
+    "career_goals": ["Senior Data Scientist", "Machine Learning Engineer"],
+    "completed_trainings": ["Data Science Bootcamp", "Advanced SQL"]
+  },
+  {
+    "employee_id": "EMP002",
+    "name": "Bob Smith",
+    "current_role": "Backend Developer",
+    "skills": {
+      "Java": 4,
+      "Spring Boot": 4,
+      "SQL": 4,
+      "Docker": 2
+    },
+    "performance_rating": 4.2,
+    "experience_years": 3,
+    "career_goals": ["Cloud Architect"],
+    "completed_trainings": ["Java Masterclass"]
+  }
+]

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPulse | Career Development Analytics</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <div>
+                <h1>CareerPulse</h1>
+                <p style="color: var(--text-muted)">Elite Talent Intelligence Platform</p>
+            </div>
+            <div class="user-selector" id="userSelector">
+                <!-- User buttons will be injected here -->
+            </div>
+        </header>
+
+        <div class="dashboard-grid">
+            <!-- Left Column: Profile & Stats -->
+            <div class="side-col">
+                <div class="card profile-card animate" id="profileCard">
+                    <!-- Profile data injected here -->
+                </div>
+                
+                <div class="card animate" style="margin-top: 24px;">
+                    <h3 class="card-title">🚀 Growth Ops</h3>
+                    <div id="growthOps" class="rec-list">
+                        <!-- Growth ops injected here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Gaps & Path -->
+            <div class="main-col">
+                <div class="card animate">
+                    <h3 class="card-title">🔍 Skill Gap Analysis</h3>
+                    <div id="targetRoleSelector" style="margin-bottom: 20px; display: flex; gap: 10px;">
+                        <!-- Role targets injected here -->
+                    </div>
+                    <div id="gapContainer">
+                        <!-- Gaps injected here -->
+                    </div>
+                </div>
+
+                <div class="card animate" style="margin-top: 24px;">
+                    <h3 class="card-title">📚 Recommended Training</h3>
+                    <div id="trainingContainer" class="rec-list">
+                        <!-- Training card injected here -->
+                    </div>
+                </div>
+                
+                <div class="card animate" style="margin-top: 24px;">
+                    <h3 class="card-title">🪜 Career Roadmap</h3>
+                    <div id="pathContainer">
+                        <!-- Career path injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data & App Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
